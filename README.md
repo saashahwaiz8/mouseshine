@@ -1,2 +1,7 @@
-# mouseshine
-Just a short, easy-to-use program that is totally free and helps significantly in making tutorials, works with OBS Studio and not tested on other recording studios.
+# How to make it work?
+
+If you have Python, open CMD and type ```py -3 -m pip install pyautogui pynput pystray pillow```. This will download the required libraries for the project.
+
+If you have VS Code, type in the Terminal ```pip install pyautogui pynput pystray pillow```.
+
+If you encounter any issues, please feel free to let me know.
